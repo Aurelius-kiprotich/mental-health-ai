@@ -1,0 +1,8 @@
+pandas
+scikit-learn
+transformers
+torch
+datasets
+streamlit
+fastapi
+uvicorn
